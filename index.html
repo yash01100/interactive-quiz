@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Programming Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="quiz-container">
+        <section id="intro-section">
+            <h1>Web Programming Quiz</h1>
+            <p>Test your knowledge of Python, JavaScript, and Web Development concepts. Answer all the questions to see
+                your final score!</p>
+            <button id="start-btn" class="btn">Start Quiz</button>
+        </section>
+
+        <section id="quiz-section" class="hidden">
+            <h2 id="question-text">Question goes here</h2>
+            <div id="options-container">
+            </div>
+            <button id="next-btn" class="btn hidden">Next Question</button>
+        </section>
+
+        <section id="result-section" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <p>Your Final Score: <span id="score-display">0</span> out of <span id="total-questions">0</span></p>
+            <h3 id="feedback-message">Feedback</h3>
+            <button id="restart-btn" class="btn">Restart Quiz</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
